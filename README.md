@@ -1,12 +1,19 @@
 # NERV Tactical Operations Admin Panel ⚡
 
-[![Live Demo](https://img.shields.io/badge/demo-github--pages-ff9900?style=for-the-badge&logo=github)](https://kanishk-upadhyay.github.io/NERV-admin-panel/)
-[![React 18](https://img.shields.io/badge/React-18.3-61dafb?style=for-the-badge&logo=react)](https://react.dev/)
+[![GitHub Pages](https://img.shields.io/badge/demo-github--pages-ff9900?style=for-the-badge&logo=github)](https://kanishk-upadhyay.github.io/NERV-admin-panel/)
+[![Surge Edge](https://img.shields.io/badge/demo-surge.sh-10b981?style=for-the-badge)](https://kanishk-nerv.surge.sh/)
+[![React 19](https://img.shields.io/badge/React-19.2-61dafb?style=for-the-badge&logo=react)](https://react.dev/)
 [![Redux Toolkit](https://img.shields.io/badge/Redux%20Toolkit-2.0-764abc?style=for-the-badge&logo=redux)](https://redux-toolkit.js.org/)
 [![Recharts](https://img.shields.io/badge/Telemetry-Recharts-22c55e?style=for-the-badge)](https://recharts.org/)
 [![License](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)](LICENSE)
 
-An enterprise-grade tactical operations dashboard and state management platform inspired by **Evangelion's MAGI System** (`MELCHIOR-1`, `BALTHASAR-2`, `CASPER-3`). Features **Material 3 Expressive** and **Authentic MAGI Terminal Mode**, real-time time-series telemetry charts, bulk data operations with manifest export, and simulated async latency with optimistic UI rollbacks.
+An enterprise-grade tactical operations dashboard and state management platform inspired by **Evangelion's MAGI System** (`MELCHIOR-1`, `BALTHASAR-2`, `CASPER-3`). Features **Material 3 Expressive** and **Authentic MAGI Terminal Mode**, real-time time-series telemetry charts, bulk data operations with manifest export, route-level code splitting, and simulated async latency with optimistic UI rollbacks.
+
+<p>
+  <b>Live Deployments:</b>
+  <a href="https://kanishk-upadhyay.github.io/NERV-admin-panel/"><b>GitHub Pages Production Mirror</b></a> •
+  <a href="https://kanishk-nerv.surge.sh/"><b>Surge Standby Edge</b></a>
+</p>
 
 ---
 
