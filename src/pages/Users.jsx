@@ -2,7 +2,6 @@ import { useState, useCallback } from "react";
 import { useSelector, useDispatch } from "react-redux";
 import {
   selectAllUsers,
-  selectTheme,
   selectSimulatedLatency,
   selectSimulateFailure,
 } from "../store/selectors";
@@ -52,7 +51,6 @@ const validate = (values) => {
  */
 const Users = () => {
   const users = useSelector(selectAllUsers);
-  const theme = useSelector(selectTheme);
   const simulatedLatency = useSelector(selectSimulatedLatency);
   const simulateFailure = useSelector(selectSimulateFailure);
 

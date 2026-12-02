@@ -5,9 +5,6 @@ import {
   selectActiveUsers,
   selectTotalProducts,
   selectOrderRevenue,
-  selectTotalOrders,
-  selectCategoryCount,
-  selectAverageProductPrice,
   selectAllProducts,
   selectAllOrders,
   selectTheme,
@@ -43,9 +40,6 @@ const Dashboard = () => {
   const activeUsers = useSelector(selectActiveUsers);
   const totalProducts = useSelector(selectTotalProducts);
   const totalRevenue = useSelector(selectOrderRevenue);
-  const totalOrders = useSelector(selectTotalOrders);
-  const categoryCount = useSelector(selectCategoryCount);
-  const avgPrice = useSelector(selectAverageProductPrice);
   const products = useSelector(selectAllProducts);
   const orders = useSelector(selectAllOrders);
 

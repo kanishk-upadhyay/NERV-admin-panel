@@ -2,7 +2,6 @@ import { useState } from "react";
 import { useSelector, useDispatch } from "react-redux";
 import {
   selectAllOrders,
-  selectTheme,
   selectSimulatedLatency,
   selectSimulateFailure,
 } from "../store/selectors";
@@ -28,7 +27,6 @@ import { exportToCsv } from "../utils/exportCsv";
  */
 const Orders = () => {
   const orders = useSelector(selectAllOrders);
-  const theme = useSelector(selectTheme);
   const simulatedLatency = useSelector(selectSimulatedLatency);
   const simulateFailure = useSelector(selectSimulateFailure);
 
